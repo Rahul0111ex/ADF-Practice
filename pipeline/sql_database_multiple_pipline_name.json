@@ -63,7 +63,7 @@
 							"typeProperties": {
 								"source": {
 									"type": "AzureSqlSource",
-									"queryTimeout": "00:10:00",
+									"queryTimeout": "00:50:00",
 									"isolationLevel": "ReadUncommitted",
 									"partitionOption": "None"
 								},
