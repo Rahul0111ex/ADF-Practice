@@ -1,0 +1,16 @@
+{
+	"name": "adfpractice-for-rahul0111ex",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ad2c7c9a-6b4b-4354-a8d9-0965c5fa9987",
+		"tenantId": "970706fd-d195-4916-a274-85d09f7a05aa"
+	}
+}
