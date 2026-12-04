@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfpractice-for-rahul0111ex"
+		},
+		"AzureDataLakeStorage1linkservice_accountKey": {
+			"value": ""
+		},
+		"AzureSqlDatabaselinkservice_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1linkservice_properties_typeProperties_url": {
+			"value": "https://devstorageaccountex004.dfs.core.windows.net/"
+		},
+		"AzureSqlDatabaselinkservice_properties_typeProperties_server": {
+			"value": "practicesqlserverrahul.database.windows.net"
+		},
+		"AzureSqlDatabaselinkservice_properties_typeProperties_database": {
+			"value": "sql_cloud_database"
+		},
+		"AzureSqlDatabaselinkservice_properties_typeProperties_userName": {
+			"value": "practiceserverrahul"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
