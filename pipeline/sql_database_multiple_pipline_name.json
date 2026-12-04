@@ -38,6 +38,12 @@
 						"dependencyConditions": [
 							"Succeeded"
 						]
+					},
+					{
+						"activity": "demo_wait_time_added",
+						"dependencyConditions": [
+							"Succeeded"
+						]
 					}
 				],
 				"userProperties": [],
@@ -120,6 +126,22 @@
 							]
 						}
 					]
+				}
+			},
+			{
+				"name": "demo_wait_time_added",
+				"type": "Wait",
+				"dependsOn": [
+					{
+						"activity": "Lookup_to_get_all_table_meta_data",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 5
 				}
 			}
 		],
