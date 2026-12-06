@@ -316,7 +316,7 @@
 				"annotations": [],
 				"type": "RestResource",
 				"typeProperties": {
-					"relativeUrl": "user"
+					"relativeUrl": "users"
 				},
 				"schema": []
 			},
