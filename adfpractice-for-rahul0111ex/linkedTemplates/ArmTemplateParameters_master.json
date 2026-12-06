@@ -23,6 +23,9 @@
 		"AzureSqlDatabaselinkservice_properties_typeProperties_userName": {
 			"value": "practiceserverrahul"
 		},
+		"RestServiceLS_properties_typeProperties_url": {
+			"value": "https://jsonplaceholder.typicode.com/"
+		},
 		"containerUri": {
 			"value": ""
 		},
